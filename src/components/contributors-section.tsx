@@ -1,5 +1,6 @@
-import { ArrowRight, Github, HeartHandshake, ShieldCheck } from 'lucide-react';
+import { ArrowRight, HeartHandshake, ShieldCheck } from 'lucide-react';
 import Link from 'next/link';
+import { GitHubIcon } from '@/components/github-icon';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -29,7 +30,7 @@ export function ContributorsSection() {
               </Button>
               <Button size="lg" variant="outline" asChild>
                 <Link href="https://github.com/Create-Python-App">
-                  <Github className="mr-2 h-4 w-4" />
+                  <GitHubIcon className="mr-2 h-4 w-4" />
                   GitHub org
                 </Link>
               </Button>

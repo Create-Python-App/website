@@ -1,10 +1,11 @@
 'use client';
 
-import { Gauge, Github, Menu, Package, Search } from 'lucide-react';
+import { Gauge, Menu, Package, Search } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { CommunityLogo } from '@/components/community-logo';
+import { GitHubIcon } from '@/components/github-icon';
 import { usePerformanceMode } from '@/components/performance-provider';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { Button } from '@/components/ui/button';
@@ -148,7 +149,7 @@ export function SiteHeader({ onOpenCommand }: { onOpenCommand?: () => void }) {
           </Link>
           <Link href="https://github.com/Create-Python-App" target="_blank" aria-label="GitHub">
             <Button variant="ghost" size="icon">
-              <Github className="h-5 w-5" />
+              <GitHubIcon className="h-5 w-5" />
             </Button>
           </Link>
           <Button variant="outline" size="icon" className="md:hidden" aria-label="Search" onClick={onOpenCommand}>
