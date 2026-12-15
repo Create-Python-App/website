@@ -1,10 +1,11 @@
 'use client';
-import { ArrowLeft, ArrowRight, Check, Code, Github, Package, Puzzle, Server } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Code, Package, Puzzle, Server } from 'lucide-react';
 import Link from 'next/link';
 import React from 'react';
 import { AnimatedGradient } from '@/components/animated-gradient';
 import { CopyButton } from '@/components/copy-button';
 import { ExtensionCard } from '@/components/extension-card';
+import { GitHubIcon } from '@/components/github-icon';
 import { ParticlesBackground } from '@/components/particles-background';
 import { TemplateExtensionCombo } from '@/components/template-extension-combo';
 import { Badge } from '@/components/ui/badge';
@@ -212,7 +213,7 @@ export function TemplateDetailsClient({ template, compatibleExtensions }: Templa
                       variant="outline"
                       className="w-full backdrop-blur-xs bg-background/30 border-primary/20 hover:bg-background/50 transition-all duration-300"
                     >
-                      <Github className="mr-2 h-4 w-4" />
+                      <GitHubIcon className="mr-2 h-4 w-4" />
                       View on GitHub
                     </Button>
                   </Link>
